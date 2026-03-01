@@ -1,4 +1,6 @@
 # ChatGPT Project Exporter
+# If you find this helpful, and want to support the effort: https://buymeacoffee.com/pdxsrw
+# If not, no worries.
 
 A cross-platform Python script that uses Selenium + Chrome to export ChatGPT project conversations to JSON files.
 
