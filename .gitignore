@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Selenium/browser profile and logs
+chrome-selenium-profile/
+chromedriver.log
+
+# Exported data
+ChatGPT_Export/
+*.json
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
